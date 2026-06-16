@@ -1,7 +1,11 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  images: {
+    domains: [],
+  },
+  // Allow external styles/fonts
+  transpilePackages: ['lucide-react'],
 };
 
 export default nextConfig;

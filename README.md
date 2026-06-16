@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🐾 TOEIC Pet Adventure
 
-## Getting Started
+**Học TOEIC từ vựng & ngữ pháp qua game RPG với thú cưng pixel!**
 
-First, run the development server:
+## 🌟 Tính năng
+
+- 🗺️ **Adventure Map** — 8 cấp độ với storyline
+- 🦉 **Pixel Pet Companion** — Hootie, cú mèo pixel đồng hành
+- 🎯 **Battle Shooter** — Bắn từ vựng đúng để tiêu diệt quái
+- 👹 **Grammar Boss** — Đánh bại trùm bằng kiến thức ngữ pháp
+- 🤖 **AI Scenarios** — Vùng Đất AI tạo nội dung mới mỗi lần
+- 📊 **RPG Progression** — Level, XP, stats, pet evolution
+- 📚 **6 Grammar Topics** — SVA, Tenses, Prepositions, Articles, Clauses, Conditionals
+
+## 🚀 Quick Start
 
 ```bash
+# Install
+npm install
+
+# Dev
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+
+# Build
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🔧 Environment
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Copy `.env.example` to `.env.local` and add your Gemini API key (optional):
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+GEMINI_API_KEY=your_key_here
+```
 
-## Learn More
+## 🏗️ Tech Stack
 
-To learn more about Next.js, take a look at the following resources:
+- **Next.js 15** (App Router, TypeScript)
+- **Tailwind CSS 4**
+- **Zustand** (state management)
+- **Canvas API** (pixel art + shooter game)
+- **Web Audio API** (sound effects)
+- **SVG** (adventure map)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📁 Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+```
+src/
+├── app/           # Routes & pages
+├── components/    # React components
+├── data/          # Game data (levels, sprites, grammar)
+├── hooks/         # Game state (zustand store)
+├── engine/        # Audio engine
+├── types/         # TypeScript types
+└── lib/           # Firebase config
+```
 
-## Deploy on Vercel
+## 🌐 Deploy on Vercel
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Domain: `toeic-pet.vercel.app`
